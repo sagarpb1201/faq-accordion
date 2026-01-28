@@ -24,8 +24,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Solution]([https://your-solution-url.com](https://www.frontendmentor.io/solutions/responsive-faq-accordion-XzlwxrNy2q))
+- Live Site URL: [Live]([https://sagarpb1201.github.io/faq-accordion/))
 
 ### Built with
 
